@@ -1,0 +1,32 @@
+/* 태그 선택자 : 태그 선택자를 HTML 태그로 지정 */
+body {
+  background-color: bisque;
+  font-family: "Malgun Gothic", "Apple Gothic";
+  color: #222;
+  line-height: 1, 5;
+}
+/* 클래스 선택자 : 클래스는 앞에 . 이 붙는다 */
+.btn {
+  border: none;
+  border-radius: 10px;
+  background-color: cadetblue;
+  color: aquamarine;
+  padding: 8px 20px;
+}
+
+/* 자손 선택자 */
+nav a {
+  color: #1d64b0;
+  text-decoration: none;
+}
+
+/* 자식 선택자 */
+nav > ul > li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+/* 가상 클래스 */
+nav a:hover {
+  text-decoration: underline;
+}
