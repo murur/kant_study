@@ -3,14 +3,14 @@ body {
   background-color: bisque;
   font-family: "Malgun Gothic", "Apple Gothic";
   color: #222;
-  line-height: 1, 5;
+  line-height: 1.5;
 }
 /* 클래스 선택자 : 클래스는 앞에 . 이 붙는다 */
 .btn {
   border: none;
   border-radius: 10px;
   background-color: cadetblue;
-  color: aquamarine;
+  color: white;
   padding: 8px 20px;
 }
 
@@ -46,7 +46,7 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
-  border-bottom: 1px solid;
+  text-align: center;
 }
 
 nav ul {
@@ -68,4 +68,28 @@ nav ul {
   text-align: center;
   background-color: beige;
   color: rgb(234, 57, 57);
+}
+
+h1 {
+  font-size: 36px;
+  margin: 10px;
+}
+
+h2,
+h3 {
+  margin-top: 10px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 8px;
+}
+
+.btn:hover {
+  background-color: #477d80;
 }
