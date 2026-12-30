@@ -42,12 +42,12 @@ TIL 및 별도 프로젝트 저장소는 이번 통합 대상에 포함하지 �
 
 | 이전 저장소 | 통합 위치 |
 | --- | --- |
-| [kant_python](https://github.com/murur/kant_python) | 01_python, 02_database, 03_ML, 초기 04_frontend |
-| [CH2_myNameCard](https://github.com/murur/CH2_myNameCard) | 04_frontend |
-| [kant-blog](https://github.com/murur/kant-blog) | 04_frontend/kant-blog |
-| [movie-pick](https://github.com/murur/movie-pick) | assignments/movie-pick |
+| [kant_python](https://github.com/murur/kant_study/commit/936e9d02dbd362c46daa755988ae2ef7ec4e221a) | 01_python, 02_database, 03_ML, 초기 04_frontend |
+| [CH2_myNameCard](https://github.com/murur/kant_study/commit/e25efb1d89ac0aa2639c9f6d8534887b95b9a4bf) | 04_frontend |
+| [kant-blog](https://github.com/murur/kant_study/commit/7e11151bc6d414918a63fac80532958767613121) | 04_frontend/kant-blog |
+| [movie-pick](https://github.com/murur/kant_study/commit/5369d1b94b022618b443c6523663bdf3afc3418b) | assignments/movie-pick |
 
-네 저장소의 main 커밋 이력을 병합하여 보존했습니다. 기존 공개 자료의 중복 파일은 한 번만 정리했으며, 원본 저장소는 삭제하거나 변경하지 않았습니다. 통합 이후의 새 수업 코드와 과제는 알맞은 폴더에 추가합니다.
+네 저장소의 main 커밋 이력을 병합하여 보존했습니다. 기존 공개 자료의 중복 파일은 한 번만 정리했으며, 통합과 이력 검증 후 중복 원본 저장소 4개를 정리했으며, 위 링크는 현재 통합 저장소 안에 보존된 원본 main 커밋을 가리킵니다. 통합 이후의 새 수업 코드와 과제는 알맞은 폴더에 추가합니다.
 
 ## 관리 규칙
 
